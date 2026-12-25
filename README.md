@@ -115,5 +115,5 @@ Tests need no broker and no LLM: the listeners stay stopped and the chat model i
 ## Release
 
 Each push to `main` runs `.github/workflows/release.yml`. The workflow builds and pushes the image
-`docker.correcta.staily.dev/correcta/evaluation-criteria-llm-gateway:sha-<short sha>`. Then it sets that tag in the
+`docker.correcta.live/correcta/evaluation-criteria-llm-gateway:sha-<short sha>`. Then it sets that tag in the
 production overlay of `CorrectaIFBA/infra`. There is no staging overlay for this app.
