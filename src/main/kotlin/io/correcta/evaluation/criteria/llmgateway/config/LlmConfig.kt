@@ -12,5 +12,7 @@ import org.springframework.context.annotation.Configuration
 class LlmConfig {
 
     @Bean
-    fun chatClient(builder: ChatClient.Builder): ChatClient = builder.build()
+    fun chatClient(builder: ChatClient.Builder): ChatClient =
+        // TODO: temporary, remove with PromptPrinterAdvisor.
+        builder.defaultAdvisors(PromptPrinterAdvisor()).build()
 }
