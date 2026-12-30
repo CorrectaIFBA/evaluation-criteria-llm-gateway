@@ -354,13 +354,15 @@ Toda evidência associada ao código-fonte deve apresentar posições verificáv
 Formatos permitidos:
 
 - `{line}:{init-column}-{line}:{finish-column}`: um trecho dentro de uma única linha; as duas linhas são iguais.
-- `{init-line}-{finish-line}`: linhas inteiras.
+- `{init-line}-{finish-line}`: linhas inteiras. Para uma única linha inteira, repita o número: `{line}-{line}`.
+
+Toda posição contém um hífen com início e fim. Um número isolado, como `42`, é inválido; use `42-42`.
 
 Exemplos:
 
 - `10:4-10:25`
 - `15-19`
-- `42-47`
+- `42-42`
 
 Regras:
 
@@ -441,7 +443,7 @@ Antes de produzir a resposta, verifique internamente:
 4. Todas as notas estão entre 0.00 e 1.00.
 5. Todos os impactos estão entre -1.00 e 1.00.
 6. Todos os tipos de evidência são válidos.
-7. As posições correspondem ao código original.
+7. As posições correspondem ao código original e seguem os formatos da seção 6, inclusive `42-42` para uma única linha.
 8. As evidências sustentam as notas.
 9. Não existem penalizações duplicadas.
 10. As notas são coerentes com os impactos apresentados.
